@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — PHP Mailer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="bg-grid"></div>
+
+  <header class="site-header">
+    <div class="logo">✦ PHP Mailer</div>
+    <nav>
+      <a href="#" class="nav-link">Home</a>
+      <a href="#contact" class="nav-link active">Contact</a>
+      <a href="admin/logs.php" class="nav-link">Logs</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="eyebrow">Get in touch</span>
+      <h1>Let's <em>talk</em> about<br>your project</h1>
+      <p class="lead">Send a message and receive a beautiful confirmation email instantly. Powered by PHP + PHPMailer.</p>
+    </section>
+
+    <div class="form-wrapper">
+      <div class="form-card">
+        <div id="alert" class="alert hidden"></div>
+
+        <form id="contactForm" novalidate>
+          <div class="field-row">
+            <div class="field">
+              <label for="name">Full name</label>
+              <input type="text" id="name" name="name" placeholder="Jane Doe" required>
+              <span class="field-error"></span>
+            </div>
+            <div class="field">
+              <label for="email">Email address</label>
+              <input type="email" id="email" name="email" placeholder="jane@example.com" required>
+              <span class="field-error"></span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="How can we help?" required>
+            <span class="field-error"></span>
+          </div>
+
+          <div class="field">
+            <label for="service">Service of interest</label>
+            <select id="service" name="service">
+              <option value="">— Select one —</option>
+              <option value="web-design">Web Design</option>
+              <option value="web-development">Web Development</option>
+              <option value="email-systems">Email Systems</option>
+              <option value="cms">CMS Development</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us about your project..." required></textarea>
+            <span class="field-error"></span>
+            <span class="char-count">0 / 1000</span>
+          </div>
+
+          <div class="field checkbox-field">
+            <label class="checkbox-label">
+              <input type="checkbox" id="copy" name="copy" value="1">
+              <span class="checkmark"></span>
+              Send me a copy of this message
+            </label>
+          </div>
+
+          <button type="submit" class="btn-submit" id="submitBtn">
+            <span class="btn-text">Send message</span>
+            <span class="btn-loader hidden">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="2" stroke-dasharray="40" stroke-dashoffset="10" class="spin"/>
+              </svg>
+              Sending…
+            </span>
+            <span class="btn-icon">→</span>
+          </button>
+        </form>
+      </div>
+
+      <aside class="contact-info">
+        <div class="info-block">
+          <span class="info-icon">📍</span>
+          <div>
+            <strong>Location</strong>
+            <p>Puerto Vallarta, México</p>
+          </div>
+        </div>
+        <div class="info-block">
+          <span class="info-icon">📧</span>
+          <div>
+            <strong>Email</strong>
+            <p>hello@yourdomain.com</p>
+          </div>
+        </div>
+        <div class="info-block">
+          <span class="info-icon">⏱</span>
+          <div>
+            <strong>Response time</strong>
+            <p>Within 24 hours</p>
+          </div>
+        </div>
+        <div class="info-block">
+          <span class="info-icon">🔒</span>
+          <div>
+            <strong>Spam protection</strong>
+            <p>Server-side validation + rate limiting</p>
+          </div>
+        </div>
+        <div class="tech-stack">
+          <p class="tech-label">Built with</p>
+          <div class="tech-tags">
+            <span>PHP 8</span>
+            <span>PHPMailer</span>
+            <span>MySQL</span>
+            <span>Vanilla JS</span>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>PHP Contact Mailer — Portfolio Project · <a href="https://github.com/yourusername/php-contact-mailer">View on GitHub</a></p>
+  </footer>
+
+  <script src="assets/js/form.js"></script>
+</body>
+</html>
